@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Davud Badyshev</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Xx+V5fYoYjZ5JhU8pbnPV6gU1Wc3+uKnv3cCn+0MFZXA+UCIne9AAEfWfPYM3S6iN7ubZ/MeWnYdXebjFf14Zw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <div class="theme-toggle">
+    <button id="toggle-theme">🌙</button>
+  </div>
+  <header>
+    <div class="container fade-in">
+      <h1 id="name">Davud Badyshev</h1>
+      <div class="lang-toggle">
+        <button onclick="setLang('en')">EN</button>
+        <button onclick="setLang('ru')">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container fade-in">
+    <div class="about-card">
+      <h2 id="about-heading"></h2>
+      <p id="about-text"></p>
+    </div>
+    <a href="index.html" id="back-home" class="link-button"></a>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="footer-text">© 2025 Davud Badyshev. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="lang.js"></script>
+  <script>
+    const toggleThemeBtn = document.getElementById('toggle-theme');
+    toggleThemeBtn.onclick = () => {
+      document.body.classList.toggle('light');
+      toggleThemeBtn.textContent = document.body.classList.contains('light') ? '☀️' : '🌙';
+    };
+  </script>
+</body>
+</html>

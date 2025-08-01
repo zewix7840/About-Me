@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Davud Badyshev</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    .contact-list span.username {
+      color: #4da6ff;
+      margin-left: 8px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div class="theme-toggle">
+    <button id="toggle-theme">🌙</button>
+  </div>
+  <header>
+    <div class="container fade-in">
+      <h1 id="name"><a href="#" class="name-link">Davud Badyshev</a></h1>
+      <div class="lang-toggle">
+        <button onclick="setLang('en')">EN</button>
+        <button onclick="setLang('ru')">RU</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container fade-in">
+    <div class="about-card" id="intro-card">
+      <p id="intro"></p>
+    </div>
+    <a href="about.html" id="about-link" class="link-button"></a>
+    <h2>Contacts</h2>
+    <ul class="contact-list">
+      <li><a href="https://www.tiktok.com/@dw.orbit" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a><span class="username">@dw.orbit</span></li>
+      <li><a href="https://www.instagram.com/dw.orbit" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a><span class="username">@dw.orbit</span></li>
+    </ul>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p class="footer-text">© 2025 Davud Badyshev. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="scrollTop">↑</button>
+
+  <script src="lang.js"></script>
+  <script>
+    // Scroll to top
+    const scrollTopBtn = document.getElementById('scrollTop');
+    window.onscroll = () => {
+      scrollTopBtn.style.display = window.scrollY > 200 ? 'block' : 'none';
+    };
+    scrollTopBtn.onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+
+    // Theme switcher
+    const toggleThemeBtn = document.getElementById('toggle-theme');
+    toggleThemeBtn.onclick = () => {
+      document.body.classList.toggle('light');
+      toggleThemeBtn.textContent = document.body.classList.contains('light') ? '☀️' : '🌙';
+    };
+  </script>
+</body>
+</html>
